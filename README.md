@@ -2,15 +2,18 @@
 
 A Concentration-style memory card game written in Java. Flip two cards at a time and try to match every pair before you run out of moves.
 
+![starting board](images/screenshot1.png)
+
 ## How to play
 
 - The board is a full 52-card deck, dealt face down in 4 rows of 13.
 - Click a card to flip it, then click a second card.
-- Two cards match if they have the **same rank and the same color**. A red 7 matches any other red 7, and a black 7 matches any other black 7.
-- Matched cards turn into a "yay!" tile.
-- The score starts at 26 pairs and drops by 1 for every match. Reach 0 to win.
+- Two cards match if they have the **same rank and the same color**. A red 7 matches a red 7, and a black 7 matches a black 7.
+- The score starts at 26 and drops by 1 for every match. Reach 0 to win.
 - You get 150 moves. If they run out first, the game is over.
 - Press **R** at any time to reshuffle and restart.
+
+![mid-game](images/screenshot2.png)
 
 ## Tech
 
@@ -22,6 +25,9 @@ A Concentration-style memory card game written in Java. Flip two cards at a time
 
 - `CardGame.java`: the `Card` class, helper classes (`ArrayListUtils`, `CardUtils`), and `ExamplesCard`, which holds the tests and launches the game
 - `CardWorld.java`: the game world (scoring, moves, click handling, and drawing the board)
+
+![win screen](images/screenshot3.png)
+![lose screen](images/screenshot4.png)
 
 ## Running it
 
