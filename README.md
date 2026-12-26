@@ -15,6 +15,10 @@ A Concentration-style memory card game written in Java. Flip two cards at a time
 
 ![mid-game](images/screenshot2.png)
 
+![win screen](images/screenshot3.png)
+
+![lose screen](images/screenshot4.png)
+
 ## Tech
 
 - Java
@@ -26,8 +30,7 @@ A Concentration-style memory card game written in Java. Flip two cards at a time
 - `CardGame.java`: the `Card` class, helper classes (`ArrayListUtils`, `CardUtils`), and `ExamplesCard`, which holds the tests and launches the game
 - `CardWorld.java`: the game world (scoring, moves, click handling, and drawing the board)
 
-![win screen](images/screenshot3.png)
-![lose screen](images/screenshot4.png)
+
 
 ## Running it
 
